@@ -1,0 +1,16 @@
+{
+	"name" :			"Fixes: Declick Cathedral Units",
+	"description" :		"Declick sound for units",
+	"author" :			"Dark Imagine",
+	"depends" : ["cathedral-town"],
+	"version" : "1.0.0",	
+	"contact": "https://forum.vcmi.eu/t/my-collection-of-fixes-and-spices-for-mods/6280",	
+	"modType" :			"Creatures",
+	"russian" : {
+		"name" : "Фиксы: Антикликер для юнитов из Собора",
+		"description" : "Убирает раздражающие клики в звуках Юнитов"
+	},
+
+
+	"compatibility" :	{"min" : "1.6.0"}
+}
