@@ -1,0 +1,22 @@
+{
+	"courtyard:toughnessPotion": {
+		"levels": {
+			"base": {
+				"battleEffects": {
+					"toughness": {
+						"type": "community-patches.courtyard-fixes:potionTimed",
+						"bonus": {
+							"giant": {
+								"duration": "N_TURNS"
+							},
+							"potionMarkerEffect": {
+								"duration": "N_TURNS",
+								"hidden": true
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

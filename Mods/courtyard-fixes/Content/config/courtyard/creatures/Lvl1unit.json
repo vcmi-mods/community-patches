@@ -1,0 +1,16 @@
+{
+	"courtyard:cupid": {
+		"aiValue": 90,
+		"fightValue": 84
+	},
+	"courtyard:graniteCupid": {
+		"abilities": {
+			"stun": {
+				"stacking": "courtyard.graniteCupidStun",
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"aiValue": 150,
+		"fightValue": 138
+	}
+}

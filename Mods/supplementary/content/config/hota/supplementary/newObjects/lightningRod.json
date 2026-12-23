@@ -1,0 +1,278 @@
+{
+	"lightningRod" : {
+		"name" : "Lightning Generator",
+		"handler" : "configurable",
+		"types" : {
+			"lightningRod" : {
+				"name" : "Lightning Generator",
+				"rmg" : {
+					"value" : 5500,
+					"rarity" : 10,
+					"zoneLimit" : 1
+				},
+				"sounds" : {
+					"visit" : [
+						"FAERIE"
+					]
+				},
+				"canRefuse" : true,
+				"rewards" : [
+					{
+						"message" : "{Lightning Generator}\n\nThe Lightning Generator is a small experiment in the use of electrical energy. Now that the controller is fully charged, do you want to experience the power of lightning?",
+						"bonuses" : [
+							{
+								"type" : "OPENING_BATTLE_SPELL",
+								"val" : 3,
+								"subtype" : "teslaLightning",
+								"propagator" : "HERO",
+								"duration" : "ONE_BATTLE"
+							}
+						]
+					}
+				],
+				"onVisitedMessage" : "{Lightning Generator}\n\nThe Lightning Generator is being charged, waiting for the next startup experiment.",
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"resetParameters" : {
+					"weeks" : 1,
+					"visitors" : true
+				},
+				"templates" : {
+					"AVCnlr01" : {
+						"animation" : "hota/supplementary/others/AVCnlr01",
+						"visitableFrom" : [
+							"---",
+							"++-",
+							"+++"
+						],
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"allowedTerrains" : [
+							"wasteland"
+						]
+					}
+				}
+			}
+		}
+	},
+	"windGenerator" : {
+		"name" : "Wind Turbine",
+		"handler" : "configurable",
+		"base" : {
+			"sounds" : {
+				"ambient" : [
+					"LOOPWIND"
+				],
+				"visit" : [
+					"GENIE"
+				]
+			}
+		},
+		"types" : {
+			"windGenerator" : {
+				"aiValue" : 1500,
+				"rmg" : {
+					"value" : 1500,
+					"rarity" : 40,
+					"zoneLimit" : 1
+				},
+				"compatibilityIdentifiers" : [
+					"object"
+				],
+
+				"onVisitedMessage" : "{Wind Turbine}\n\nThe wind turbine is not producing any more energy at the moment, you can wait for it to recharge.",
+				"resetParameters" : {
+					"weeks" : 1,
+					"visitors" : true,
+					"rewards" : true
+				},
+				"templates" : {
+					"windGenerator" : {
+						"animation" : "hota/supplementary/others/windGene",
+						"visitableFrom" : [
+							"---",
+							"-++",
+							"+++"
+						],
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VVVV",
+							"VVBA"
+						],
+						"allowedTerrains" : [
+							"wasteland"
+						]
+					}
+				},
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"rewards" : [
+					{
+						"appearChance" : {
+							"max" : 10
+						},
+						"bonuses" : [
+							{
+								"type" : "GENERATE_RESOURCE",
+								"subtype" : "crystal",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"stacking" : "ALWAYS",
+								"duration" : "ONE_WEEK"
+							}
+						],
+						"resources" : [
+							{
+								"type" : "crystal",
+								"amount" : 5
+							}
+						],
+						"message" : "@core.bonus.HOTA_STRING_LIBRARY.description.7"
+					},
+					{
+						"appearChance" : {
+							"min" : 10,
+							"max" : 20
+						},
+						"bonuses" : [
+							{
+								"type" : "GENERATE_RESOURCE",
+								"subtype" : "gems",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"stacking" : "ALWAYS",
+								"duration" : "ONE_WEEK"
+							}
+						],
+						"resources" : [
+							{
+								"type" : "gems",
+								"amount" : 5
+							}
+						],
+						"message" : "@core.bonus.HOTA_STRING_LIBRARY.description.7"
+					},
+					{
+						"appearChance" : {
+							"min" : 20,
+							"max" : 30
+						},
+						"bonuses" : [
+							{
+								"type" : "GENERATE_RESOURCE",
+								"subtype" : "sulfur",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"stacking" : "ALWAYS",
+								"duration" : "ONE_WEEK"
+							}
+						],
+						"resources" : [
+							{
+								"type" : "sulfur",
+								"amount" : 5
+							}
+						],
+						"message" : "@core.bonus.HOTA_STRING_LIBRARY.description.7"
+					},
+					{
+						"appearChance" : {
+							"min" : 30,
+							"max" : 40
+						},
+						"bonuses" : [
+							{
+								"type" : "GENERATE_RESOURCE",
+								"subtype" : "mercury",
+								"val" : 1,
+								"valueType" : "BASE_NUMBER",
+								"stacking" : "ALWAYS",
+								"duration" : "ONE_WEEK"
+							}
+						],
+						"resources" : [
+							{
+								"type" : "mercury",
+								"amount" : 5
+							}
+						],
+						"message" : "@core.bonus.HOTA_STRING_LIBRARY.description.7"
+					},
+					{
+						"appearChance" : {
+							"min" : 40,
+							"max" : 60
+						},
+						"bonuses" : [
+							{
+								"type" : "GENERATE_RESOURCE",
+								"subtype" : "wood",
+								"val" : 2,
+								"valueType" : "BASE_NUMBER",
+								"stacking" : "ALWAYS",
+								"duration" : "ONE_WEEK"
+							}
+						],
+						"resources" : [
+							{
+								"type" : "wood",
+								"amount" : 10
+							}
+						],
+						"message" : "@core.bonus.HOTA_STRING_LIBRARY.description.7"
+					},
+					{
+						"appearChance" : {
+							"min" : 60,
+							"max" : 80
+						},
+						"bonuses" : [
+							{
+								"type" : "GENERATE_RESOURCE",
+								"subtype" : "ore",
+								"val" : 2,
+								"valueType" : "BASE_NUMBER",
+								"stacking" : "ALWAYS",
+								"duration" : "ONE_WEEK"
+							}
+						],
+						"resources" : [
+							{
+								"type" : "ore",
+								"amount" : 10
+							}
+						],
+						"message" : "@core.bonus.HOTA_STRING_LIBRARY.description.7"
+					},
+					{
+						"appearChance" : {
+							"min" : 80,
+							"max" : 100
+						},
+						"bonuses" : [
+							{
+								"type" : "GENERATE_RESOURCE",
+								"subtype" : "gold",
+								"val" : 1000,
+								"valueType" : "BASE_NUMBER",
+								"stacking" : "ALWAYS",
+								"duration" : "ONE_WEEK"
+							}
+						],
+						"resources" : [
+							{
+								"type" : "gold",
+								"amount" : 2000
+							}
+						],
+						"message" : "@core.bonus.HOTA_STRING_LIBRARY.description.7"
+					}
+				]
+			}
+		}
+	}
+}

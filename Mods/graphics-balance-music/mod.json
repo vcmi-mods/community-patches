@@ -5,6 +5,7 @@
 	"author" : "Dark Imagine",
 	"contact" : "https://forum.vcmi.eu/t/my-collection-of-fixes-and-spices-for-mods/6280",
 	"version" : "1.10",
+	"keepDisabled": true,
 	"changelog" :
 	{
 		"1.10"   : [ "Update to vcmi-1.7 format" ],

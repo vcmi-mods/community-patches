@@ -1,0 +1,110 @@
+{
+	"courtyard:potionSupply": {
+		"levels": {
+			"base": {
+				"battleEffects": {
+					"potionSupply": {
+						"bonus": {
+							"addRegenerationPotion#override": {
+								"propagator": "HERO",
+								"type": "SPELL",
+								"subtype": "regenerationPotion",
+								"val": 0,
+								"duration": "ONE_BATTLE",
+								"valueType": "AT_LEAST",
+								"hidden": true
+							},
+							"addWeaponPoisonPotion#override": {
+								"propagator": "HERO",
+								"type": "SPELL",
+								"subtype": "weaponPoisonPotion",
+								"val": 0,
+								"duration": "ONE_BATTLE",
+								"valueType": "AT_LEAST",
+								"hidden": true
+							}
+						}
+					}
+				}
+			},
+			"basic": {
+				"battleEffects": {
+					"potionSupply": {
+						"bonus": {
+							"addDragonPotion#override": {
+								"propagator": "HERO",
+								"type": "SPELL",
+								"subtype": "dragonPotion",
+								"val": 0,
+								"duration": "ONE_BATTLE",
+								"valueType": "AT_LEAST",
+								"hidden": true
+							}
+						}
+					}
+				}
+			},
+			"advanced": {
+				"battleEffects": {
+					"potionSupply": {
+						"bonus": {
+							"addDragonPotion#override": {
+								"propagator": "HERO",
+								"type": "SPELL",
+								"subtype": "dragonPotion",
+								"val": 1,
+								"duration": "ONE_BATTLE",
+								"valueType": "AT_LEAST",
+								"hidden": true
+							},
+							"addToughnessPotion#override": {
+								"propagator": "HERO",
+								"type": "SPELL",
+								"subtype": "toughnessPotion",
+								"val": 0,
+								"duration": "ONE_BATTLE",
+								"valueType": "AT_LEAST",
+								"hidden": true
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"battleEffects": {
+					"potionSupply": {
+						"bonus": {
+							"addDragonPotion#override": {
+								"propagator": "HERO",
+								"type": "SPELL",
+								"subtype": "dragonPotion",
+								"val": 2,
+								"duration": "ONE_BATTLE",
+								"valueType": "AT_LEAST",
+								"hidden": true
+							},
+							"addToughnessPotion#override": {
+								"propagator": "HERO",
+								"type": "SPELL",
+								"subtype": "toughnessPotion",
+								"val": 1,
+								"duration": "ONE_BATTLE",
+								"valueType": "AT_LEAST",
+								"hidden": true
+							},
+							"addEtheralPotion#override": {
+								"propagator": "HERO",
+								"type": "SPELL",
+								"subtype": "etheralPotion",
+								"val": 0,
+								"duration": "ONE_BATTLE",
+								"valueType": "AT_LEAST",
+								"hidden": true
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

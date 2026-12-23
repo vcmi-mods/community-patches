@@ -1,0 +1,22 @@
+{
+	"courtyard:mandrake": {
+		"aiValue": 1602,
+		"cost": {
+			"gold": 900
+		},
+		"fightValue": 1409
+	},
+	"courtyard:regalMandrake": {
+		"abilities": {
+			"reviveVines": {
+				"stacking": "courtyard.regrowthMastery",
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"aiValue": 2380,
+		"cost": {
+			"gold": 1200
+		},
+		"fightValue": 2004
+	}
+}

@@ -1,0 +1,14 @@
+{
+	"name" : "Community Patches",
+	"description" : "A collection of community fixes, visual enhancements and gameplay tweaks. Choose which patches to enable in the VCMI Launcher.",
+	"modType" : "Other",
+	"author" : "VCMI community",
+	"contact" : "https://github.com/vcmi-mods/community-patches/issues",
+	"version" : "1.0.0",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"changelog" : {
+		"1.0.0" : [ "Initial release of the Community Patches collection." ]
+	}
+}

@@ -1,0 +1,24 @@
+{
+	"courtyard:summonApparition": {
+		"levels": {
+			"base": {
+				"description": "Raises temporary Ephemeral Apparitions from a fallen friendly living stack, consuming its corpse. Apparitions last until the second subsequent round starts (third with Migdigravia).",
+				"battleEffects": {
+					"demonSummon#override": {
+						"id": "courtyard:apparition",
+						"permanent": false,
+						"type": "core:demonSummon"
+					}
+				},
+				"targetModifier": {
+					"smart": true
+				}
+			}
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.MECHANICAL": "absolute"
+			}
+		}
+	}
+}

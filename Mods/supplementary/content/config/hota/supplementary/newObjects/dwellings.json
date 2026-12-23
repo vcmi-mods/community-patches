@@ -1,0 +1,54 @@
+{
+	"core:creatureGeneratorSpecial" : {
+		"types" : {
+			"steelGolemFactory" : {
+				"name" : "Steel Golem Factory",
+				"creatures" : [
+					[
+						"stoneGolem"
+					],
+					[
+						"steelGolem"
+					],
+					[
+						"goldGolem"
+					],
+					[
+						"diamondGolem"
+					]
+				],
+				"sounds" : {
+					"ambient" : [
+						"LOOPFACT"
+					]
+				},
+				"guards" : [
+					{
+						"amount" : 12,
+						"type" : "steelGolem"
+					},
+					{
+						"amount" : 9,
+						"type" : "goldGolem"
+					},
+					{
+						"amount" : 6,
+						"type" : "diamondGolem"
+					}
+				],
+				"templates" : {
+					"default" : {
+						"animation" : "hota/supplementary/others/golemFactory",
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VBA"
+						]
+					}
+				},
+				"kingdomOverviewImage" : "hota/supplementary/others/flagport/flagfac9.def"
+			}
+		}
+	}
+}

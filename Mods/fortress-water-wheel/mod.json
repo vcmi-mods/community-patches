@@ -1,0 +1,13 @@
+{
+	"name": "Fortress Water Wheel",
+	"description": "Restores the animated water wheel on the Fortress town screen when the Capitol is built.",
+	"author": "misiokles",
+	"version": "1.0.0",
+	"modType": "Graphical",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"factions": [
+		"config/fortress-water-wheel.json"
+	]
+}

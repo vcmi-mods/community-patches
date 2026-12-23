@@ -1,0 +1,57 @@
+{
+	"courtyard:00auk": {
+		"specialty": {
+			"bonuses": {
+				"dodoSpeed": {
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "dodo",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"greaterDodoMorale": {
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "greaterDodo",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"battleDodoResist": {
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "battleDodo",
+							"includeUpgrades": false
+						}
+					],
+					"stacking": "courtyard.battleDodoSelfResistance",
+					"valueType": "BASE_NUMBER"
+				},
+				"battleDodoResistAura": {
+					"val": 100,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "battleDodo",
+							"includeUpgrades": false
+						}
+					],
+					"valueType": "PERCENT_TO_ALL"
+				},
+				"battleDodoMagicReduction": {
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "battleDodo",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"courtyard:homunculus": {
+		"abilities": {
+			"regeneration": {
+				"stacking": "courtyard.homunculusRegeneration",
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"aiValue": 152,
+		"fightValue": 151
+	},
+	"courtyard:gildedHomunculus": {
+		"abilities": {
+			"regeneration": {
+				"stacking": "courtyard.gildedHomunculusRegeneration",
+				"valueType": "BASE_NUMBER"
+			},
+			"increasedSpellDamage": {
+				"subtype": "any",
+				"stacking": "courtyard.gildedHomunculusSpellDamage",
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"aiValue": 233,
+		"fightValue": 213,
+		"name": {
+			"singular": "Gilded Homunculus"
+		}
+	}
+}

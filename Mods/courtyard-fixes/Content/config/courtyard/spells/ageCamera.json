@@ -1,0 +1,20 @@
+{
+	"courtyard:ageCamera": {
+		"levels": {
+			"base": {
+				"description": "Reduces the maximum health of an enemy creature by 33% for 3 battle rounds.",
+				"battleEffects": {
+					"spellsDamage": {
+						"battleLogSingular": "@core.genrltxt.551",
+						"battleLogPlural": "@core.genrltxt.552",
+						"bonus": {
+							"reduceHEALTH": {
+								"turns": 3
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

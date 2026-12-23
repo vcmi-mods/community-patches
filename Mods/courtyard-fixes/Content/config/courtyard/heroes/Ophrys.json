@@ -1,0 +1,11 @@
+{
+	"courtyard:06ophrys": {
+		"specialty": {
+			"bonuses": {
+				"vinesFirstStrike": {
+					"subtype": "damageTypeMelee"
+				}
+			}
+		}
+	}
+}

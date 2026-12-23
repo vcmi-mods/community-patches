@@ -1,0 +1,12 @@
+{
+	"courtyard:05raphus": {
+		"specialty": {
+			"stepSize": 10
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the speed of Marble and Granite Cupids by 1 and their base Attack and Defense by 10% per hero level. Casts Reconstruction at expert mastery."
+			}
+		}
+	}
+}

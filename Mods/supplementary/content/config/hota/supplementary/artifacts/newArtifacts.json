@@ -1,0 +1,341 @@
+{
+	"hollowEye" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "MISC",
+		"class" : "MAJOR",
+		"value" : 7500,
+		"bonuses" : {
+			"spell" : {
+				"subtype" : "blind",
+				"type" : "SPELL_IMMUNITY",
+				"addInfo" : 1
+			},
+			"scouting" : {
+				"type" : "SIGHT_RADIUS",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER"
+			}
+		},
+		"graphics" : {
+			"image" : "hota/supplementary/artifacts/hollowEye",
+			"map" : "hota/supplementary/artifacts/hollowEyeMap",
+			"scenarioBonus" : "hota/supplementary/artifacts/hollowEyeBonus"
+		},
+		"text" : {
+			"description" : "{Hollow Eye}\n\nThe Hollow Eye increases the scouting radius by +2. It also makes hero's troops immune to Blind spell.",
+			"event" : "After exploring in the dark swamp for a long time, you finally found a mysterious spyglass. You picked it up, hoping that it could help you get out of this endless swamp.",
+			"name" : "Hollow Eye"
+		}
+	},
+	"greatBattleBow" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "MISC",
+		"class" : "MAJOR",
+		"value" : 7500,
+		"bonuses" : {
+			"damgeBoost" : {
+				"type" : "PERCENTAGE_DAMAGE_BOOST",
+				"subtype" : "damageTypeRanged",
+				"val" : 15,
+				"valueType" : "ADDITIVE_VALUE",
+				"limiters" : [
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "PERCENTAGE_DAMAGE_BOOST",
+						"bonusSubtype" : "damageTypeRanged",
+						"bonusSourceType" : "SECONDARY_SKILL",
+						"bonusSourceID" : "archery"
+					}
+				]
+			}
+		},
+		"graphics" : {
+			"image" : "hota/supplementary/artifacts/greaterBow",
+			"map" : "hota/supplementary/artifacts/greaterBowMap",
+			"scenarioBonus" : "hota/supplementary/artifacts/greaterBowBonus"
+		},
+		"text" : {
+			"description" : "{Great Battle Bow}\n\nGreat Battle Bow increases hero's Archery skill by +15%.",
+			"event" : "An archer trying to draw the huge bow, but he couldn't do it no matter how hard he tried. Then you passed by and easily drew the bow, leaving him stunned. He was too embarrassed to ask for the bow back.",
+			"name" : "Great Battle Bow"
+		}
+	},
+	"fangOfTheLastScream" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "RIGHT_HAND",
+		"class" : "MAJOR",
+		"value" : 7500,
+		"bonuses" : {
+			"skill" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			},
+			"spell" : {
+				"subtype" : "bloodlust",
+				"type" : "SPECIAL_PECULIAR_ENCHANT"
+			}
+		},
+		"graphics" : {
+			"image" : "hota/supplementary/artifacts/fangScream",
+			"map" : "hota/supplementary/artifacts/fangScreamMap",
+			"scenarioBonus" : "hota/supplementary/artifacts/fangScreamBonus"
+		},
+		"text" : {
+			"description" : "{Fang of the Last Scream}\n\nHeld with the right hand, Fang of the Last Scream gives +5 to hero's attack skill. It also gives the specialty of Bloodlust to hero who equipped it.",
+			"event" : "After exploring in the dark swamp for a long time, you finally found a steel battle claw. You picked it up, hoping that it could help you cut down the brambles and get out of this endless swamp.",
+			"name" : "Fang of the Last Scream"
+		}
+	},
+	"greatWoeOfTheCrawlers" : {
+		"class" : "RELIC",
+		"components" : [
+			"fangOfTheLastScream",
+			"greatBattleBow",
+			"hollowEye"
+		],
+		"graphics" : {
+			"image" : "hota/supplementary/artifacts/crawler",
+			"map" : "hota/supplementary/artifacts/crawlerMap",
+			"scenarioBonus" : "hota/supplementary/artifacts/crawlerBonus"
+		},
+		"slot" : "RIGHT_HAND",
+		"text" : {
+			"description" : "{Great Woe of the Crawlers}\n\nThe Great Woe of the Crawlers is an ancient weapon from Pactal's family. It increases all your Primary Skills by 3, and increases Fortress creatures' damages by 30% and speed by 2.",
+			"event" : "The sharp claws sticking out of the ground make you think it is the remains of some beast, but when you get closer, you find the Great Woe of the Crawlers.",
+			"name" : "Great Woe of the Crawlers"
+		},
+		"bonuses" : {
+			"skill1" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
+			},
+			"skill2" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
+			},
+			"skill3" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
+			},
+			"skill4" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
+			},
+			"skill5" : {
+				"type" : "CREATURE_DAMAGE",
+				"subtype" : "creatureDamageBoth",
+				"valueType" : "PERCENT_TO_BASE",
+				"val" : 30,
+				"limiters" : [
+					{
+						"type" : "FACTION_LIMITER",
+						"faction" : "fortress"
+					}
+				]
+			},
+			"skill6" : {
+				"type" : "STACKS_SPEED",
+				"val" : 2,
+				"valueType" : "BASE_NUMBER",
+				"limiters" : [
+					{
+						"type" : "FACTION_LIMITER",
+						"faction" : "fortress"
+					}
+				]
+			}
+		},
+
+		"type" : [
+			"HERO"
+		],
+		"value" : 10000
+	},
+	"helmetAnduran" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "HEAD",
+		"class" : "MAJOR",
+		"value" : 8000,
+		"bonuses" : {
+			"knowledge" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "knowledge",
+				"valueType" : "BASE_NUMBER",
+				"val" : 5
+			}
+		},
+		"graphics" : {
+			"image" : "hota/supplementary/artifacts/anHem",
+			"map" : "hota/supplementary/artifacts/andu1Map",
+			"scenarioBonus" : "hota/supplementary/artifacts/anduran1"
+		},
+		"text" : {
+			"description" : "{Helmet of Anduran}\n\nThe mind of its bearer remains clear and undisturbed. Increases Knowledge by +5.",
+			"event" : "You've heard that the Helmet of Anduran is the equipment of a holy knight, so you pick it up, hoping that its divine light will protect you.",
+			"name" : "Helmet of Anduran"
+		}
+	},
+	"swordAnduran" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "RIGHT_HAND",
+		"class" : "MAJOR",
+		"value" : 8000,
+		"bonuses" : {
+			"attack" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "attack",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			}
+		},
+		"graphics" : {
+			"image" : "hota/supplementary/artifacts/anSword",
+			"map" : "hota/supplementary/artifacts/andu2Map",
+			"scenarioBonus" : "hota/supplementary/artifacts/anduran2"
+		},
+		"text" : {
+			"description" : "{Sword of Anduran}\n\nIts blade shines with righteous fury. Increases Attack by +5.",
+			"event" : "You've heard that the Sword of Anduran is the equipment of a holy knight, so you pick it up, hoping that its divine light will protect you.",
+			"name" : "Sword of Anduran"
+		}
+	},
+	"plateAnduran" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "TORSO",
+		"class" : "MAJOR",
+		"value" : 8000,
+		"bonuses" : {
+			"spellpower" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "spellpower",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			}
+		},
+		"graphics" : {
+			"image" : "hota/supplementary/artifacts/anPlate",
+			"map" : "hota/supplementary/artifacts/andu3Map",
+			"scenarioBonus" : "hota/supplementary/artifacts/anduran3"
+		},
+		"text" : {
+			"description" : "{Breastplate of Anduran}\n\nMagical energy flows through it with extraordinary strength. Increases Spell Power by +5.",
+			"event" : "You've heard that the Breastplate of Anduran is the equipment of a holy knight, so you pick it up, hoping that its divine light will protect you.",
+			"name" : "Breastplate of Anduran"
+		}
+	},
+	"shieldAnduran" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "LEFT_HAND",
+		"class" : "MAJOR",
+		"value" : 8000,
+		"bonuses" : {
+			"defence" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "defence",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			}
+		},
+		"graphics" : {
+			"image" : "hota/supplementary/artifacts/anShield",
+			"map" : "hota/supplementary/artifacts/andu4Map",
+			"scenarioBonus" : "hota/supplementary/artifacts/anduran4"
+		},
+		"text" : {
+			"description" : "{Shield of Anduran}\n\nLegend says it has withstood even the most devastating blows. Increases Defense by +5.",
+			"event" : "You've heard that the Shield of Anduran is the equipment of a holy knight, so you pick it up, hoping that its divine light will protect you.",
+			"name" : "Shield of Anduran"
+		}
+	},
+	"garbAnduran" : {
+		"type" : [
+			"HERO"
+		],
+		"slot" : "LEFT_HAND",
+		"class" : "RELIC",
+		"components" : [
+			"helmetAnduran",
+			"swordAnduran",
+			"plateAnduran",
+			"shieldAnduran"
+		],
+		"fusedComponents" : true,
+		"value" : 15000,
+		"bonuses" : {
+			"attack" : {
+				"subtype" : "attack",
+				"type" : "PRIMARY_SKILL",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			},
+			"defence" : {
+				"subtype" : "defence",
+				"type" : "PRIMARY_SKILL",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			},
+			"spellpower" : {
+				"subtype" : "spellpower",
+				"type" : "PRIMARY_SKILL",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			},
+			"knowledge" : {
+				"subtype" : "knowledge",
+				"type" : "PRIMARY_SKILL",
+				"val" : 5,
+				"valueType" : "BASE_NUMBER"
+			},
+			"morale" : {
+				"type" : "MORALE",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
+			},
+			"luck" : {
+				"type" : "LUCK",
+				"val" : 3,
+				"valueType" : "BASE_NUMBER"
+			},
+			"townPortal" : {
+				"subtype" : "townPortal",
+				"type" : "SPELL",
+				"val" : 3,
+				"valueType" : "AT_LEAST"
+			}
+		},
+		"graphics" : {
+			"image" : "hota/supplementary/artifacts/anGarb",
+			"map" : "hota/supplementary/artifacts/andu5Map",
+			"scenarioBonus" : "hota/supplementary/artifacts/anduran5"
+		},
+		"text" : {
+			"description" : "{Battle Garb of Anduran}\n\nIt is said that its bearer walks in the light of the gods themselves. Increases all primary skills by +5, and Morale and Luck by +3. Allows the hero to cast {Town Portal} at the highest level.",
+			"event" : "You've heard that the Battle Garb of Anduran is the equipment of a holy knight, so you pick it up, hoping that its divine light will protect you.",
+			"name" : "Battle Garb of Anduran"
+		}
+	}
+}

@@ -1,0 +1,15 @@
+{
+	"courtyard:potionCartCreature": {
+		"abilities#override": {
+			"inactive": {
+				"type": "NOT_ACTIVE"
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION"
+			},
+			"warmachine": {
+				"type": "SIEGE_WEAPON"
+			}
+		}
+	}
+}

@@ -1,0 +1,81 @@
+{
+	"courtyard:dodo": {
+		"abilities": {
+			"slayer": {
+				"stacking": "courtyard.dodoSlayer",
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"aiValue": 731,
+		"fightValue": 628
+	},
+	"courtyard:battleDodo": {
+		"abilities": {
+			"slayer": {
+				"stacking": "courtyard.dodoSlayer",
+				"valueType": "BASE_NUMBER"
+			},
+			"magicDamageReductionAura": {
+				"stacking": "courtyard.battleDodoAura",
+				"valueType": "BASE_NUMBER"
+			},
+			"selfResistance": {
+				"type": "MAGIC_RESISTANCE",
+				"val": 20,
+				"stacking": "courtyard.battleDodoSelfResistance",
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"aiValue": 1219,
+		"fightValue": 1009
+	},
+	"courtyard:greaterDodo": {
+		"abilities#override": {
+			"slayer": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchanted",
+				"addInfo": {
+					"spell": "slayer"
+				},
+				"val": 3,
+				"stacking": "courtyard.dodoSlayer",
+				"valueType": "BASE_NUMBER"
+			},
+			"fearless": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0,
+				"description": "{Fearless}\nImmune to Fear ability",
+				"icon": "courtyard/icons/bonuses/e_fearl.png"
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"description": "{No Retaliation}\nAffected unit will never retaliate to an attack",
+				"icon": "courtyard/icons/bonuses/E_RETAIL.png"
+			},
+			"attacks": {
+				"type": "ADDITIONAL_ATTACK",
+				"val": 2
+			},
+			"mortify": {
+				"type": "MORALE",
+				"val": -1,
+				"propagator": "BATTLE_WIDE",
+				"limiters": [
+					"noneOf",
+					"OPPOSITE_SIDE",
+					{
+						"type": "CREATURE_TYPE_LIMITER",
+						"creature": "dodo",
+						"includeUpgrades": true
+					}
+				],
+				"description": "{Decreases allies morale}\nGrand Dodos decrease the morale of allied non-Dodo creatures by one.",
+				"icon": "courtyard/icons/bonuses/negativemorale.png",
+				"propagationUpdater": "BONUS_OWNER_UPDATER"
+			}
+		},
+		"aiValue": 1445,
+		"fightValue": 1234
+	}
+}

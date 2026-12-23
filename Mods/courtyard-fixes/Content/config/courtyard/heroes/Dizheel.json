@@ -1,0 +1,42 @@
+{
+	"courtyard:04dizheel": {
+		"specialty": {
+			"bonuses": {
+				"diplomacy#override": {
+					"type": "WANDERING_CREATURES_JOIN_BONUS",
+					"val": 1,
+					"valueType": "ADDITIVE_VALUE",
+					"updater": {
+						"type": "TIMES_HERO_LEVEL",
+						"stepSize": 12
+					},
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "WANDERING_CREATURES_JOIN_BONUS",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "core:diplomacy"
+						}
+					]
+				},
+				"surrender": {
+					"type": "SURRENDER_DISCOUNT",
+					"val": 1,
+					"valueType": "ADDITIVE_VALUE",
+					"updater": {
+						"type": "TIMES_HERO_LEVEL",
+						"stepSize": 4
+					},
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "SURRENDER_DISCOUNT",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "core:diplomacy"
+						}
+					]
+				}
+			}
+		}
+	}
+}

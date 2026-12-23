@@ -1,0 +1,40 @@
+{
+	"courtyard:courtyard": {
+		"town": {
+			"buildings": {
+				"grail": {
+					"description": "The Ivory Tower increases weekly creature growth in this town by 50%, provides your kingdom with an additional 5000 gold each day, and increases magical spell damage dealt by your heroes by 50%."
+				},
+				"special2": {
+					"description": "The Magic Fountain immediately restores a visiting hero’s spell points to their normal maximum, once per day.",
+					"configuration": {
+						"visitMode": "bonus",
+						"selectMode": "selectFirst"
+					}
+				},
+				"special3": {
+					"description": "The Magic Absorber grants troops defending this town an additional 50 percentage points of general magical damage reduction, up to a total of 100%.",
+					"bonuses": [
+						{
+							"type": "SPELL_DAMAGE_REDUCTION",
+							"val": 50,
+							"subtype": "any",
+							"propagator": "TOWN_AND_VISITOR",
+							"valueType": "BASE_NUMBER"
+						},
+						{
+							"type": "SPELL_DAMAGE_REDUCTION",
+							"subtype": "any",
+							"val": 100,
+							"valueType": "AT_MOST",
+							"propagator": "TOWN_AND_VISITOR"
+						}
+					]
+				},
+				"townFountain": {
+					"description": "A decorative fountain that appears when the City Hall is built."
+				}
+			}
+		}
+	}
+}

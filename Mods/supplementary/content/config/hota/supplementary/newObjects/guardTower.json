@@ -1,0 +1,214 @@
+{
+	"core:creatureBank" : {
+		"types" : {
+			"guardTower" : {
+				"name" : "Guard Tower",
+				"aiValue" : 5000,
+				"templates" : {
+					"normal" : {
+						"animation" : "hota/supplementary/others/guardTower",
+						"visitableFrom" : [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VVBA"
+						],
+						"allowedTerrains" : [
+							"rough",
+							"dirt",
+							"sand",
+							"wasteland"
+						]
+					}
+				},
+				"sounds" : {
+					"ambient" : [
+						"LOOPFACT"
+					]
+				},
+				"rmg" : {
+					"value" : 7000,
+					"rarity" : 10
+				},
+				"onGuardedMessage" : "{Guard Tower}\n\nYou wandered around the sentry post and learned that there were many mercenary gunslingers guarding this tower. Of course, they had been hired for a long time and had accumulated a lot of treasures. Do you want to enter here to challenge?",
+				"onVisited" : [
+					{
+						"message" : "{Guard Tower}\n\nYou climbed up to this unmanned watchtower and found that there was nothing valuable except some empty boxes, tables and chairs. Finally, you climbed to the top of the tower, which was indeed a great viewing point.", // Such a despicable act reduces your army's morale.
+						"revealTiles" : {
+							"radius" : 15,
+							"surface" : 1,
+							"subterra" : 1,
+							"water" : 1,
+							"rock" : 1
+						}
+					}
+				],
+				"visitMode" : "once",
+				"selectMode" : "selectFirst",
+				"guardsLayout" : "creatureBankNarrow",
+				"rewards" : [
+					{
+						"message" : "@core.bonus.HOTA_STRING_LIBRARY.description.6",
+						"appearChance" : {
+							"min" : 0,
+							"max" : 30
+						},
+						"guards" : [
+							{
+								"amount" : 4,
+								"type" : "gunslinger"
+							},
+							{
+								"amount" : 4,
+								"type" : "gunslinger"
+							},
+							{
+								"amount" : 4,
+								"type" : "gunslinger",
+								"upgradeChance" : 50
+							},
+							{
+								"amount" : 4,
+								"type" : "gunslinger"
+							},
+							{
+								"amount" : 4,
+								"type" : "gunslinger"
+							}
+						],
+						"resources" : {
+							"gold" : 1000
+						},
+						"creatures" : [
+							{
+								"amount" : 4,
+								"type" : "gunslinger"
+							}
+						]
+					},
+					{
+						"message" : "@core.bonus.HOTA_STRING_LIBRARY.description.6",
+						"appearChance" : {
+							"min" : 30,
+							"max" : 60
+						},
+						"guards" : [
+							{
+								"amount" : 6,
+								"type" : "gunslinger"
+							},
+							{
+								"amount" : 6,
+								"type" : "gunslinger"
+							},
+							{
+								"amount" : 6,
+								"type" : "gunslinger",
+								"upgradeChance" : 50
+							},
+							{
+								"amount" : 6,
+								"type" : "gunslinger"
+							},
+							{
+								"amount" : 6,
+								"type" : "gunslinger"
+							}
+						],
+						"resources" : {
+							"gold" : 2000
+						},
+						"creatures" : [
+							{
+								"amount" : 6,
+								"type" : "gunslinger"
+							}
+						]
+					},
+					{
+						"message" : "@core.bonus.HOTA_STRING_LIBRARY.description.6",
+						"appearChance" : {
+							"min" : 60,
+							"max" : 90
+						},
+						"guards" : [
+							{
+								"amount" : 8,
+								"type" : "gunslinger"
+							},
+							{
+								"amount" : 8,
+								"type" : "gunslinger"
+							},
+							{
+								"amount" : 8,
+								"type" : "gunslinger",
+								"upgradeChance" : 50
+							},
+							{
+								"amount" : 8,
+								"type" : "gunslinger"
+							},
+							{
+								"amount" : 8,
+								"type" : "gunslinger"
+							}
+						],
+						"resources" : {
+							"gold" : 3000
+						},
+						"creatures" : [
+							{
+								"amount" : 8,
+								"type" : "gunslinger"
+							}
+						]
+					},
+					{
+						"message" : "@core.bonus.HOTA_STRING_LIBRARY.description.6",
+						"appearChance" : {
+							"min" : 90,
+							"max" : 100
+						},
+						"guards" : [
+							{
+								"amount" : 12,
+								"type" : "gunslinger"
+							},
+							{
+								"amount" : 12,
+								"type" : "gunslinger"
+							},
+							{
+								"amount" : 12,
+								"type" : "gunslinger",
+								"upgradeChance" : 50
+							},
+							{
+								"amount" : 12,
+								"type" : "gunslinger"
+							},
+							{
+								"amount" : 12,
+								"type" : "gunslinger"
+							}
+						],
+						"resources" : {
+							"gold" : 4000
+						},
+						"creatures" : [
+							{
+								"amount" : 12,
+								"type" : "gunslinger"
+							}
+						]
+					}
+				]
+			}
+		}
+	}
+}

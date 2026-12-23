@@ -1,0 +1,114 @@
+{
+	"author": "Trith, special thanks to: avatar, Kammer, Andruids, Hobbicus and MDT team",
+	"licenseName": "Creative Commons Attribution-ShareAlike",
+	"licenseURL": "http://creativecommons.org/licenses/by-sa/4.0/deed",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"name": "Courtyard Fixes",
+	"description": "Balance and mechanics updates for Courtyard town.",
+	"modType": "Other",
+	"version": "1.0.0",
+	"keepDisabled": true,
+	"depends": [
+		"courtyard"
+	],
+	"changelog": {
+		"1.0.0": [
+			"Updated for VCMI 1.8.0; migrated legacy bonus value types and corrected bonus stacking, propagation and identifiers.",
+			"Recalibrated AI Value and Fight Value for all 15 town creatures using native CombatValue and OH3/HotA references.",
+			"Redesigned Stack Experience for all 15 town creatures, giving veteran basic forms distinct roles and preserving shared stat progression.",
+			"Rebalanced recruitment prices for Arquebusier (350), Musketeer (450), Mandrake (900) and Regal Mandrake (1200); other base stats and growth retained.",
+			"Audited all 16 hero specialties; fixed Hanester level scaling, Lumiere Force Field placement, Dizheel Diplomacy and corrected inconsistent descriptions.",
+			"Reworked Camera Obscura and temporary Apparitions: both spells available to any owner, mobile non-attacking Apparitions, corrected lifetime and Migdigravia scaling.",
+			"Fixed Potion Cart supply, First Aid progression and Caballe potion effects; corrected Immolation damage and duration, Regrowth descriptions and Dodo/Auk bonus interactions.",
+			"Fixed daily Magic Fountain visits, Magic Absorber protection for defending heroes, Grail descriptions and Journal/Letter object flags.",
+			"Added Camera Obscura to the standard War Machine Factory and optional Hirki New Ranged compatibility without replacing HotA Cannon Yard inventory.",
+			"Updated creature wiki and English/Polish descriptions to match RC1 mechanics, including potion mastery, fear, regeneration and rank thresholds; restored missing multimedia resources."
+		]
+	},
+	"spells": [
+		"config/courtyard/spells/immolation.json",
+		"config/courtyard/spells/ageCamera.json",
+		"config/courtyard/spells/vinesRevive.json",
+		"config/courtyard/spells/potionSupply.json",
+		"config/courtyard/spells/toughnessPotion.json",
+		"config/courtyard/spells/regenerationPotion.json",
+		"config/courtyard/spells/etheralPotion.json",
+		"config/courtyard/spells/weaponPoisonPotion.json",
+		"config/courtyard/spells/dragonPotion.json",
+		"config/courtyard/spells/summonApparition.json",
+		"config/courtyard/spells/lumiereForceField.json"
+	],
+	"creatures": [
+		"config/courtyard/creatures/stackExp.json",
+		"config/courtyard/creatures/wiki.json",
+		"config/courtyard/creatures/Lvl1unit.json",
+		"config/courtyard/creatures/lvl2unit.json",
+		"config/courtyard/creatures/Lvl3unit.json",
+		"config/courtyard/creatures/lvl4unit.json",
+		"config/courtyard/creatures/lvl5unit.json",
+		"config/courtyard/creatures/Lvl6unit.json",
+		"config/courtyard/creatures/Lvl7unit.json",
+		"config/courtyard/creatures/apparition.json",
+		"config/courtyard/warmachines/potionCartCreature.json",
+		"config/courtyard/warmachines/cameraObscuraCreature.json"
+	],
+	"artifacts": [
+		"config/courtyard/warmachines/potionCartArtifact.json",
+		"config/courtyard/warmachines/cameraObscuraArtifact.json"
+	],
+	"skills": [
+		"config/courtyard/skills/firstAidPotions.json"
+	],
+	"factions": [
+		"config/courtyard/town.json"
+	],
+	"scripts": [
+		"config/courtyard/scripts.json"
+	],
+	"heroes": [
+		"config/courtyard/heroes/Nefefareen.json",
+		"config/courtyard/heroes/Auk.json",
+		"config/courtyard/heroes/Dizheel.json",
+		"config/courtyard/heroes/Ophrys.json",
+		"config/courtyard/heroes/Lumiere.json",
+		"config/courtyard/heroes/Teophrast.json",
+		"config/courtyard/heroes/Migdigravia.json",
+		"config/courtyard/heroes/Hanester.json",
+		"config/courtyard/heroes/heroTexts.json"
+	],
+	"objects": [
+		"config/courtyard/otherObjects.json"
+	],
+	"german": {
+		"translations": [
+			"translation/german.json"
+		]
+	},
+	"czech": {
+		"translations": [
+			"translation/czech.json"
+		]
+	},
+	"translations": [
+		"translation/english.json"
+	],
+	"polish": {
+		"translations": [
+			"translation/polish.json"
+		],
+		"name": "Courtyard Fixes",
+		"description": "Poprawki balansu i mechanik Dworu."
+	},
+	"chinese": {
+		"translations": [
+			"translation/chinese.json"
+		]
+	},
+	"russian": {
+		"translations": [
+			"translation/russian.json"
+		]
+	}
+}

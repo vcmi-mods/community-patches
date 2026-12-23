@@ -1,0 +1,33 @@
+{
+	"courtyard:cameraObscuraCreature": {
+		"abilities#override": {
+			"ageCasting": {
+				"type": "SPELLCASTER",
+				"subtype": "spell.ageCamera",
+				"val": 3,
+				"addInfo": 100
+			},
+			"casts": {
+				"type": "CASTS",
+				"val": 5
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION"
+			},
+			"warmachine": {
+				"type": "SIEGE_WEAPON"
+			},
+			"summonCasting": {
+				"type": "SPELLCASTER",
+				"subtype": "summonApparition",
+				"val": 3,
+				"addInfo": 30
+			},
+			"summonSpellpower": {
+				"type": "SPECIFIC_SPELL_POWER",
+				"subtype": "summonApparition",
+				"val": 100
+			}
+		}
+	}
+}
