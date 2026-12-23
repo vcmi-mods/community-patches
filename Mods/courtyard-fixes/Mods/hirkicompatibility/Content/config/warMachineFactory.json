@@ -1,9 +1,9 @@
 {
-	"core:warMachineFactory": {
-		"types": {
-			"object": {
-				"creatures": {
-					"append": [
+	"core:warMachineFactory" : {
+		"types" : {
+			"object" : {
+				"creatures" : {
+					"append" : [
 						"courtyard:cameraObscuraCreature"
 					]
 				}

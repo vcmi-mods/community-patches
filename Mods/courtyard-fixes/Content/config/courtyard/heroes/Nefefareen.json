@@ -1,99 +1,99 @@
 {
-	"courtyard:11nefefareen": {
-		"specialty": {
-			"bonuses#override": {
-				"setAflame": {
-					"type": "SPELL_AFTER_ATTACK",
-					"addInfo": [
+	"courtyard:11nefefareen" : {
+		"specialty" : {
+			"bonuses#override" : {
+				"setAflame" : {
+					"type" : "SPELL_AFTER_ATTACK",
+					"addInfo" : [
 						1,
 						0
 					],
-					"subtype": "immolationCurse",
-					"val": 33,
-					"limiters": [
+					"subtype" : "immolationCurse",
+					"val" : 33,
+					"limiters" : [
 						"allOf",
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "fireNewt",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "fireNewt",
+							"includeUpgrades" : true
 						},
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "BATTLE_EVENT_TRIGGER",
-							"bonusSubtype": "fireShield",
-							"bonusSourceType": "SPELL_EFFECT",
-							"bonusSourceID": "core:fireShield"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "BATTLE_EVENT_TRIGGER",
+							"bonusSubtype" : "fireShield",
+							"bonusSourceType" : "SPELL_EFFECT",
+							"bonusSourceID" : "core:fireShield"
 						}
 					],
-					"stacking": "courtyard.salamanderImmolation",
-					"valueType": "BASE_NUMBER"
+					"stacking" : "courtyard.salamanderImmolation",
+					"valueType" : "BASE_NUMBER"
 				},
-				"salamanderReceptive": {
-					"type": "RECEPTIVE",
-					"limiters": [
+				"salamanderReceptive" : {
+					"type" : "RECEPTIVE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "fireNewt",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "fireNewt",
+							"includeUpgrades" : true
 						}
 					]
 				},
-				"salamanderEnchantSpeed": {
-					"type": "STACKS_SPEED",
-					"val": 2,
-					"limiters": [
+				"salamanderEnchantSpeed" : {
+					"type" : "STACKS_SPEED",
+					"val" : 2,
+					"limiters" : [
 						"allOf",
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "fireNewt",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "fireNewt",
+							"includeUpgrades" : true
 						},
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "BATTLE_EVENT_TRIGGER",
-							"bonusSubtype": "fireShield",
-							"bonusSourceType": "SPELL_EFFECT",
-							"bonusSourceID": "core:fireShield"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "BATTLE_EVENT_TRIGGER",
+							"bonusSubtype" : "fireShield",
+							"bonusSourceType" : "SPELL_EFFECT",
+							"bonusSourceID" : "core:fireShield"
 						}
 					]
 				},
-				"salamanderEnchantDamage": {
-					"type": "CREATURE_DAMAGE",
-					"subtype": "creatureDamageBoth",
-					"val": 2,
-					"limiters": [
+				"salamanderEnchantDamage" : {
+					"type" : "CREATURE_DAMAGE",
+					"subtype" : "creatureDamageBoth",
+					"val" : 2,
+					"limiters" : [
 						"allOf",
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "fireNewt",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "fireNewt",
+							"includeUpgrades" : true
 						},
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "BATTLE_EVENT_TRIGGER",
-							"bonusSubtype": "fireShield",
-							"bonusSourceType": "SPELL_EFFECT",
-							"bonusSourceID": "core:fireShield"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "BATTLE_EVENT_TRIGGER",
+							"bonusSubtype" : "fireShield",
+							"bonusSourceType" : "SPELL_EFFECT",
+							"bonusSourceID" : "core:fireShield"
 						}
 					]
 				},
-				"salamanderEnchantMorale": {
-					"type": "MORALE",
-					"val": 1,
-					"valueType": "AT_LEAST",
-					"limiters": [
+				"salamanderEnchantMorale" : {
+					"type" : "MORALE",
+					"val" : 1,
+					"valueType" : "AT_LEAST",
+					"limiters" : [
 						"allOf",
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "fireNewt",
-							"includeUpgrades": true
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "fireNewt",
+							"includeUpgrades" : true
 						},
 						{
-							"type": "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusType": "BATTLE_EVENT_TRIGGER",
-							"bonusSubtype": "fireShield",
-							"bonusSourceType": "SPELL_EFFECT",
-							"bonusSourceID": "core:fireShield"
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "BATTLE_EVENT_TRIGGER",
+							"bonusSubtype" : "fireShield",
+							"bonusSourceType" : "SPELL_EFFECT",
+							"bonusSourceID" : "core:fireShield"
 						}
 					]
 				}

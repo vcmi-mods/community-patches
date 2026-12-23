@@ -1,28 +1,28 @@
 {
-	"courtyard:arquebusier": {
-		"abilities": {
-			"defenseReduction": {
-				"stacking": "courtyard.arquebusierPenetration",
-				"valueType": "BASE_NUMBER"
+	"courtyard:arquebusier" : {
+		"abilities" : {
+			"defenseReduction" : {
+				"stacking" : "courtyard.arquebusierPenetration",
+				"valueType" : "BASE_NUMBER"
 			}
 		},
-		"aiValue": 573,
-		"cost": {
-			"gold": 350
+		"aiValue" : 573,
+		"cost" : {
+			"gold" : 350
 		},
-		"fightValue": 429
+		"fightValue" : 429
 	},
-	"courtyard:musketeer": {
-		"abilities": {
-			"defenseReduction": {
-				"stacking": "courtyard.musketeerPenetration",
-				"valueType": "BASE_NUMBER"
+	"courtyard:musketeer" : {
+		"abilities" : {
+			"defenseReduction" : {
+				"stacking" : "courtyard.musketeerPenetration",
+				"valueType" : "BASE_NUMBER"
 			}
 		},
-		"aiValue": 814,
-		"cost": {
-			"gold": 450
+		"aiValue" : 814,
+		"cost" : {
+			"gold" : 450
 		},
-		"fightValue": 613
+		"fightValue" : 613
 	}
 }

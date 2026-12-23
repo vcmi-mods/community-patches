@@ -1,17 +1,17 @@
 {
-	"courtyard:weaponPoisonPotion": {
-		"levels": {
-			"base": {
-				"battleEffects": {
-					"poisonPotion": {
-						"type": "community-patches.courtyard-fixes:potionTimed",
-						"bonus": {
-							"potionMarkerEffect": {
-								"type": "SPECIFIC_SPELL_DAMAGE",
-								"subtype": "potionSupply",
-								"val": 0,
-								"duration": "N_TURNS",
-								"hidden": true
+	"courtyard:weaponPoisonPotion" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"poisonPotion" : {
+						"type" : "community-patches.courtyard-fixes:potionTimed",
+						"bonus" : {
+							"potionMarkerEffect" : {
+								"type" : "SPECIFIC_SPELL_DAMAGE",
+								"subtype" : "potionSupply",
+								"val" : 0,
+								"duration" : "N_TURNS",
+								"hidden" : true
 							}
 						}
 					}

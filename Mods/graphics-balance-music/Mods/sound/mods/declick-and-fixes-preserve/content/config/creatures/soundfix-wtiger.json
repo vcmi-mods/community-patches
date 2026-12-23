@@ -1,9 +1,7 @@
 {
-	"preserve-town:misfortuneeye":
-	{
-		"sound" :
-		{
-			"attack": "preserve/TigerMelee.wav",
+	"preserve-town:misfortuneeye" : {
+		"sound" : {
+			"attack" : "preserve/TigerMelee.wav",
 			"defend" : "preserve/TigerFlinch.wav",
 			"killed" : "preserve/TigerDie.wav",
 			"move" : "preserve/TigerWalk.wav",

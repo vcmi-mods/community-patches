@@ -1,13 +1,13 @@
 {
-	"courtyard:etheralPotion": {
-		"levels": {
-			"base": {
-				"battleEffects": {
-					"ethereal": {
-						"type": "community-patches.courtyard-fixes:potionTimed",
-						"bonus": {
-							"potionMarkerEffect": {
-								"hidden": true
+	"courtyard:etheralPotion" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"ethereal" : {
+						"type" : "community-patches.courtyard-fixes:potionTimed",
+						"bonus" : {
+							"potionMarkerEffect" : {
+								"hidden" : true
 							}
 						}
 					}

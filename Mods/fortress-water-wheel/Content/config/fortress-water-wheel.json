@@ -1,17 +1,17 @@
 {
-	"core:fortress": {
-		"town": {
-			"structures": {
-				"extraCapitol": {
-					"animation": "TBFRWTRW.def",
-					"x": 320,
-					"y": 141,
-					"z": 2
+	"core:fortress" : {
+		"town" : {
+			"structures" : {
+				"extraCapitol" : {
+					"animation" : "TBFRWTRW.def",
+					"x" : 320,
+					"y" : 141,
+					"z" : 2
 				}
 			},
-			"buildings": {
-				"extraCapitol": {
-					"requires": [
+			"buildings" : {
+				"extraCapitol" : {
+					"requires" : [
 						"capitol"
 					]
 				}

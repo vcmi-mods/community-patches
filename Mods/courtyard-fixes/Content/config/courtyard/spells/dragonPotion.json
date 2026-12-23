@@ -1,13 +1,13 @@
 {
-	"courtyard:dragonPotion": {
-		"levels": {
-			"base": {
-				"battleEffects": {
-					"potionEffects": {
-						"type": "community-patches.courtyard-fixes:potionTimed",
-						"bonus": {
-							"potionMarkerEffect": {
-								"hidden": true
+	"courtyard:dragonPotion" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"potionEffects" : {
+						"type" : "community-patches.courtyard-fixes:potionTimed",
+						"bonus" : {
+							"potionMarkerEffect" : {
+								"hidden" : true
 							}
 						}
 					}

@@ -1,15 +1,16 @@
 {
 	"name" : "Replace: Fairy Alternative T1",
-	"description" : "Because there are already fairies in Conflux, and in Faires there will be dragonets.",	
+	"description" : "Because there are already fairies in Conflux, and in Faires there will be dragonets.",
 	"author" : "Dark Imagine",
-	"version" : "1.0.0",	
-	"contact": "https://forum.vcmi.eu/t/my-collection-of-fixes-and-spices-for-mods/6280",	
-	"compatibility" :
-	{
+	"version" : "1.0.0",
+	"contact" : "https://forum.vcmi.eu/t/my-collection-of-fixes-and-spices-for-mods/6280",
+	"compatibility" : {
 		"min" : "1.6.0"
-	},	
-	"modType" : "Graphical",	
-	"depends" : ["fairy-town"], 
+	},
+	"modType" : "Graphical",
+	"depends" : [
+		"fairy-town"
+	],
 	"russian" : {
 		"name" : "Замена: Сказочный Лес - Альтернативный T1 Юнит",
 		"description" : "Так как есть феи в Сопряжении, заменяет фей на дракончиков.",
@@ -17,7 +18,13 @@
 			"translation/fairy-alt-1lvl/russian.json"
 		]
 	},
-    "factions" : [ "config/town-screen/Fairy-Buildings-Edit.json" ],
-	"creatures" : [ "config/creatures/rename-fairy.json" ],
-	"heroes" : [ "config/heroes/Vanessa-rename-fairies.json" ]
+	"factions" : [
+		"config/town-screen/Fairy-Buildings-Edit.json"
+	],
+	"creatures" : [
+		"config/creatures/rename-fairy.json"
+	],
+	"heroes" : [
+		"config/heroes/Vanessa-rename-fairies.json"
+	]
 }

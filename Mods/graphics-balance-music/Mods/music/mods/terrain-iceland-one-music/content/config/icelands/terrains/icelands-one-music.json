@@ -1,6 +1,7 @@
 {
-	"newtown-terrains.icelandTerrain:icelands" :
-	{
-		"music" : [ "icelands/IceCave Theme" ]
+	"newtown-terrains.icelandTerrain:icelands" : {
+		"music" : [
+			"icelands/IceCave Theme"
+		]
 	}
 }

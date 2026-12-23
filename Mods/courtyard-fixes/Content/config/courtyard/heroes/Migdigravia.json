@@ -1,46 +1,46 @@
 {
-	"courtyard:09migdigravia": {
-		"specialty": {
-			"bonuses#override": {
-				"spellcasts": {
-					"type": "CASTS",
-					"val": 3,
-					"limiters": [
+	"courtyard:09migdigravia" : {
+		"specialty" : {
+			"bonuses#override" : {
+				"spellcasts" : {
+					"type" : "CASTS",
+					"val" : 3,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "cameraObscuraCreature",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "cameraObscuraCreature",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"summonPower": {
-					"type": "SPECIFIC_SPELL_POWER",
-					"subtype": "summonApparition",
-					"val": 10,
-					"limiters": [
+				"summonPower" : {
+					"type" : "SPECIFIC_SPELL_POWER",
+					"subtype" : "summonApparition",
+					"val" : 10,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "cameraObscuraCreature",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "cameraObscuraCreature",
+							"includeUpgrades" : false
 						}
 					],
-					"updater": {
-						"type": "TIMES_HERO_LEVEL",
-						"stepSize": 5
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 5
 					}
 				},
-				"apparitionLifetime": {
-					"type": "BATTLE_EVENT_TRIGGER",
-					"subtype": "community-patches.courtyard-fixes:apparitionLifetime",
-					"val": 3,
-					"stacking": "courtyard.apparition.lifetime",
-					"limiters": [
+				"apparitionLifetime" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "community-patches.courtyard-fixes:apparitionLifetime",
+					"val" : 3,
+					"stacking" : "courtyard.apparition.lifetime",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "apparition"
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "apparition"
 						}
 					],
-					"hidden": true
+					"hidden" : true
 				}
 			}
 		}

@@ -1,25 +1,25 @@
 {
-	"courtyard:potionCart": {
-		"bonuses": {
-			"regenerationPotion": {
-				"type": "SPELL",
-				"subtype": "courtyard:regenerationPotion",
-				"val": 0,
-				"valueType": "AT_LEAST",
-				"hidden": true
+	"courtyard:potionCart" : {
+		"bonuses" : {
+			"regenerationPotion" : {
+				"type" : "SPELL",
+				"subtype" : "courtyard:regenerationPotion",
+				"val" : 0,
+				"valueType" : "AT_LEAST",
+				"hidden" : true
 			},
-			"weaponPoisonPotion": {
-				"type": "SPELL",
-				"subtype": "courtyard:weaponPoisonPotion",
-				"val": 0,
-				"valueType": "AT_LEAST",
-				"hidden": true
+			"weaponPoisonPotion" : {
+				"type" : "SPELL",
+				"subtype" : "courtyard:weaponPoisonPotion",
+				"val" : 0,
+				"valueType" : "AT_LEAST",
+				"hidden" : true
 			},
-			"potionCartEquipped": {
-				"type": "SPELL_DURATION",
-				"subtype": "courtyard:potionSupply",
-				"val": 0,
-				"hidden": true
+			"potionCartEquipped" : {
+				"type" : "SPELL_DURATION",
+				"subtype" : "courtyard:potionSupply",
+				"val" : 0,
+				"hidden" : true
 			}
 		}
 	}

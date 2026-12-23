@@ -1,16 +1,19 @@
 {
-	"name" :			"Town: Highlands Alt Music",
-	"description" :		"Alt music in Highlands from H5",
-	"author" :			"Dark Imagine",
-	"depends" : ["highlands-town"],
-	"version" : "1.0.0",	
-	"contact": "https://forum.vcmi.eu/t/my-collection-of-fixes-and-spices-for-mods/6280",	
-	"modType" :			"Music",
+	"name" : "Town: Highlands Alt Music",
+	"description" : "Alt music in Highlands from H5",
+	"author" : "Dark Imagine",
+	"depends" : [
+		"highlands-town"
+	],
+	"version" : "1.0.0",
+	"contact" : "https://forum.vcmi.eu/t/my-collection-of-fixes-and-spices-for-mods/6280",
+	"modType" : "Music",
 	"russian" : {
 		"name" : "Город: Альтернативная музыка для Высокогорья",
 		"description" : "Альтернативная музыка для Высокогорья из H5"
 	},
 
-
-	"compatibility" :	{"min" : "1.6.0"}
+	"compatibility" : {
+		"min" : "1.6.0"
+	}
 }

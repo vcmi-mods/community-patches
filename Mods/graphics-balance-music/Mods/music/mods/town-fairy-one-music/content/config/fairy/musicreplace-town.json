@@ -1,7 +1,7 @@
 {
 	"fairy-town:fairy" : {
-			"musicTheme" : [ 
-				"music/factions/fairytown"
-			]
+		"musicTheme" : [
+			"music/factions/fairytown"
+		]
 	}
 }

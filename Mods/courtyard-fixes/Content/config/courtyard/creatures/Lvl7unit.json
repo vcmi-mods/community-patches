@@ -1,16 +1,16 @@
 {
-	"courtyard:jabberwock": {
-		"aiValue": 3788,
-		"fightValue": 3120
+	"courtyard:jabberwock" : {
+		"aiValue" : 3788,
+		"fightValue" : 3120
 	},
-	"courtyard:monstrousJabberwock": {
-		"abilities": {
-			"fearful": {
-				"stacking": "courtyard.jabberwockFear",
-				"valueType": "BASE_NUMBER"
+	"courtyard:monstrousJabberwock" : {
+		"abilities" : {
+			"fearful" : {
+				"stacking" : "courtyard.jabberwockFear",
+				"valueType" : "BASE_NUMBER"
 			}
 		},
-		"aiValue": 7865,
-		"fightValue": 6030
+		"aiValue" : 7865,
+		"fightValue" : 6030
 	}
 }

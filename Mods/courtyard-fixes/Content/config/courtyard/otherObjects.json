@@ -1,40 +1,40 @@
 {
-	"core:oceanBottle": {
-		"types": {
-			"courtyardJournal": {
-				"templates": {
-					"journal": {
-						"visitableFrom": [
+	"core:oceanBottle" : {
+		"types" : {
+			"courtyardJournal" : {
+				"templates" : {
+					"journal" : {
+						"visitableFrom" : [
 							"---",
 							"+-+",
 							"+++"
 						]
 					}
 				},
-				"visitableFromTop": false,
-				"blockVisit": true,
-				"removable": true
+				"visitableFromTop" : false,
+				"blockVisit" : true,
+				"removable" : true
 			},
-			"courtyardLetter": {
-				"templates": {
-					"letter": {
-						"visitableFrom": [
+			"courtyardLetter" : {
+				"templates" : {
+					"letter" : {
+						"visitableFrom" : [
 							"---",
 							"+-+",
 							"+++"
 						]
 					}
 				},
-				"visitableFromTop": false,
-				"blockVisit": true,
-				"removable": true
+				"visitableFromTop" : false,
+				"blockVisit" : true,
+				"removable" : true
 			}
 		}
 	},
-	"core:warMachineFactory": {
-		"base": {
-			"creatures": {
-				"append": [
+	"core:warMachineFactory" : {
+		"base" : {
+			"creatures" : {
+				"append" : [
 					"courtyard:cameraObscuraCreature"
 				]
 			}

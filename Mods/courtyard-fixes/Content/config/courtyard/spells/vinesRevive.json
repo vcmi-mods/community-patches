@@ -1,17 +1,17 @@
 {
-	"courtyard:vinesRevive": {
-		"levels": {
-			"base": {
-				"description": "{Regrowth}\n\nRestores fallen allied Vines and removes negative spell effects."
+	"courtyard:vinesRevive" : {
+		"levels" : {
+			"base" : {
+				"description" : "{Regrowth}\n\nRestores fallen allied Vines and removes negative spell effects."
 			},
-			"basic": {
-				"description": "{Regrowth}\n\nRestores fallen allied Vines and removes negative spell effects."
+			"basic" : {
+				"description" : "{Regrowth}\n\nRestores fallen allied Vines and removes negative spell effects."
 			},
-			"advanced": {
-				"description": "{Regrowth}\n\nRestores fallen allied Vines and removes negative spell effects."
+			"advanced" : {
+				"description" : "{Regrowth}\n\nRestores fallen allied Vines and removes negative spell effects."
 			},
-			"expert": {
-				"description": "{Regrowth}\n\nRestores fallen allied Vines and removes negative spell effects."
+			"expert" : {
+				"description" : "{Regrowth}\n\nRestores fallen allied Vines and removes negative spell effects."
 			}
 		}
 	}

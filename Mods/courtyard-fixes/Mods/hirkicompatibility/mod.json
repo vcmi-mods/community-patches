@@ -1,21 +1,21 @@
 {
-	"name": "Hirki Plus Patch Compatibility",
-	"description": "Keeps Camera Obscura available in the standard War Machine Factory when Hirki Plus Patch – New Ranged replaces its inventory.",
-	"modType": "Compatibility",
-	"version": "1.0.0",
-	"keepDisabled": true,
-	"depends": [
+	"name" : "Hirki Plus Patch Compatibility",
+	"description" : "Keeps Camera Obscura available in the standard War Machine Factory when Hirki Plus Patch – New Ranged replaces its inventory.",
+	"modType" : "Compatibility",
+	"version" : "1.0.0",
+	"keepDisabled" : true,
+	"depends" : [
 		"hirki-plus-patch.new ranged"
 	],
-	"compatibility": {
-		"min": "1.8.0"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"objects": [
+	"objects" : [
 		"config/warMachineFactory"
 	],
-	"polish": {
-		"name": "Zgodność z Hirki Plus Patch",
-		"description": "Dodaje Kamerę Obskurę do asortymentu standardowej Fabryki Machin Wojennych zmienionego przez New Ranged, bez nadpisywania pozostałych machin."
+	"polish" : {
+		"name" : "Zgodność z Hirki Plus Patch",
+		"description" : "Dodaje Kamerę Obskurę do asortymentu standardowej Fabryki Machin Wojennych zmienionego przez New Ranged, bez nadpisywania pozostałych machin."
 	},
-	"author": "Courtyard audit"
+	"author" : "Courtyard audit"
 }

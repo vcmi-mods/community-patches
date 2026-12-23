@@ -1,48 +1,48 @@
 {
-	"courtyard:immolationCurse": {
-		"levels": {
-			"base": {
-				"battleEffects#override": {
-					"burn": {
-						"type": "community-patches.courtyard-fixes:immolationApply",
-						"baseDamage": 20,
-						"countFactor": 5
+	"courtyard:immolationCurse" : {
+		"levels" : {
+			"base" : {
+				"battleEffects#override" : {
+					"burn" : {
+						"type" : "community-patches.courtyard-fixes:immolationApply",
+						"baseDamage" : 20,
+						"countFactor" : 5
 					}
 				}
 			},
-			"none": {
-				"description": "{Immolation}\n\nSets an enemy unit aflame, dealing damage at the beginning of each battle round, starting with the next round. Damage depends on the current size of the burning stack and the mastery of Fire Magic.",
-				"battleEffects": {
-					"burn": {
-						"baseDamage": 20,
-						"countFactor": 5
+			"none" : {
+				"description" : "{Immolation}\n\nSets an enemy unit aflame, dealing damage at the beginning of each battle round, starting with the next round. Damage depends on the current size of the burning stack and the mastery of Fire Magic.",
+				"battleEffects" : {
+					"burn" : {
+						"baseDamage" : 20,
+						"countFactor" : 5
 					}
 				}
 			},
-			"basic": {
-				"description": "{Basic Immolation}\n\nSets an enemy unit aflame, dealing damage at the beginning of each battle round, starting with the next round. Damage depends on the current size of the burning stack and the mastery of Fire Magic.",
-				"battleEffects#override": {
-					"burn": {
-						"baseDamage": 25,
-						"countFactor": 7
+			"basic" : {
+				"description" : "{Basic Immolation}\n\nSets an enemy unit aflame, dealing damage at the beginning of each battle round, starting with the next round. Damage depends on the current size of the burning stack and the mastery of Fire Magic.",
+				"battleEffects#override" : {
+					"burn" : {
+						"baseDamage" : 25,
+						"countFactor" : 7
 					}
 				}
 			},
-			"advanced": {
-				"description": "{Advanced Immolation}\n\nSets an enemy unit aflame, dealing damage at the beginning of each battle round, starting with the next round. Damage depends on the current size of the burning stack and the mastery of Fire Magic.",
-				"battleEffects#override": {
-					"burn": {
-						"baseDamage": 30,
-						"countFactor": 10
+			"advanced" : {
+				"description" : "{Advanced Immolation}\n\nSets an enemy unit aflame, dealing damage at the beginning of each battle round, starting with the next round. Damage depends on the current size of the burning stack and the mastery of Fire Magic.",
+				"battleEffects#override" : {
+					"burn" : {
+						"baseDamage" : 30,
+						"countFactor" : 10
 					}
 				}
 			},
-			"expert": {
-				"description": "{Expert Immolation}\n\nSets an enemy unit aflame, dealing damage at the beginning of each battle round, starting with the next round. Damage depends on the current size of the burning stack and the mastery of Fire Magic.",
-				"battleEffects#override": {
-					"burn": {
-						"baseDamage": 35,
-						"countFactor": 12
+			"expert" : {
+				"description" : "{Expert Immolation}\n\nSets an enemy unit aflame, dealing damage at the beginning of each battle round, starting with the next round. Damage depends on the current size of the burning stack and the mastery of Fire Magic.",
+				"battleEffects#override" : {
+					"burn" : {
+						"baseDamage" : 35,
+						"countFactor" : 12
 					}
 				}
 			}

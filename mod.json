@@ -9,6 +9,8 @@
 		"min" : "1.8.0"
 	},
 	"changelog" : {
-		"1.0.0" : [ "Initial release of the Community Patches collection." ]
+		"1.0.0" : [
+			"Initial release of the Community Patches collection."
+		]
 	}
 }

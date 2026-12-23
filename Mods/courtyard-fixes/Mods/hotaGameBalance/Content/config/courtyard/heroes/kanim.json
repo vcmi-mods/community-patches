@@ -1,11 +1,11 @@
 {
-	"courtyard:02kanim": {
-		"specialty": {
-			"stepSize": 20
+	"courtyard:02kanim" : {
+		"specialty" : {
+			"stepSize" : 20
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases the speed of Arquebusiers and Musketeers by 1, their shots by 5, and their base Attack and Defense by 20% for every 4 full hero levels."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Arquebusiers and Musketeers by 1, their shots by 5, and their base Attack and Defense by 20% for every 4 full hero levels."
 			}
 		}
 	}

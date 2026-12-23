@@ -1,10 +1,7 @@
 {
-	"tides-of-war.heroes:mdtErgon" :
-	{
-		"texts" :
-		{
-			"specialty" :
-			{
+	"tides-of-war.heroes:mdtErgon" : {
+		"texts" : {
+			"specialty" : {
 				"name" : "Amphiptherians",
 				"description" : "Increases the Attack and Defense skills of any Amphiptherians and Furious Amphiptherians for each level attained after 6th level. Additionally, Amphiptherians and Furious Amphiptherians get a permanent +1 Speed bonus.",
 				"tooltip" : "Creature bonus: Amphiptera"

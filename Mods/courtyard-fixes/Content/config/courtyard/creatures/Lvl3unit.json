@@ -1,10 +1,10 @@
 {
-	"courtyard:fireNewt": {
-		"aiValue": 219,
-		"fightValue": 194
+	"courtyard:fireNewt" : {
+		"aiValue" : 219,
+		"fightValue" : 194
 	},
-	"courtyard:salamander": {
-		"aiValue": 353,
-		"fightValue": 309
+	"courtyard:salamander" : {
+		"aiValue" : 353,
+		"fightValue" : 309
 	}
 }

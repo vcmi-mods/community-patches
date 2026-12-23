@@ -1,13 +1,13 @@
 {
-	"courtyard:regenerationPotion": {
-		"levels": {
-			"base": {
-				"battleEffects": {
-					"regenerationPotion": {
-						"type": "community-patches.courtyard-fixes:potionTimed",
-						"bonus": {
-							"potionMarkerEffect": {
-								"hidden": true
+	"courtyard:regenerationPotion" : {
+		"levels" : {
+			"base" : {
+				"battleEffects" : {
+					"regenerationPotion" : {
+						"type" : "community-patches.courtyard-fixes:potionTimed",
+						"bonus" : {
+							"potionMarkerEffect" : {
+								"hidden" : true
 							}
 						}
 					}

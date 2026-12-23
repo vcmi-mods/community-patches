@@ -1,7 +1,7 @@
 {
-	"courtyard:cameraObscura": {
-		"text": {
-			"description": "{Camera Obscura}\n\nAllows the use of Age and Summon Apparition in battle. Five shared casts per battle."
+	"courtyard:cameraObscura" : {
+		"text" : {
+			"description" : "{Camera Obscura}\n\nAllows the use of Age and Summon Apparition in battle. Five shared casts per battle."
 		}
 	}
 }

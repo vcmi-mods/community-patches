@@ -1,12 +1,12 @@
 {
-	"courtyard:03lumiere": {
-		"specialty": {
-			"bonuses": {
-				"castField": {
-					"subtype": "community-patches.courtyard-fixes:lumiereForceField"
+	"courtyard:03lumiere" : {
+		"specialty" : {
+			"bonuses" : {
+				"castField" : {
+					"subtype" : "community-patches.courtyard-fixes:lumiereForceField"
 				},
-				"castField2": {
-					"subtype": "community-patches.courtyard-fixes:lumiereForceField"
+				"castField2" : {
+					"subtype" : "community-patches.courtyard-fixes:lumiereForceField"
 				}
 			}
 		}

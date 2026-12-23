@@ -1,16 +1,11 @@
 {
-	"core:stronghold" :
-	{
-		"town" :
-		{
-			"buildings" :
-			{
-				"dwellingLvl6B" :
-				{
+	"core:stronghold" : {
+		"town" : {
+			"buildings" : {
+				"dwellingLvl6B" : {
 					"description" : "The Ziggurat allows you to recruit Amphiptherians."
 				},
-				"dwellingUpLvl6B" :
-				{
+				"dwellingUpLvl6B" : {
 					"description" : "The Ziggurat allows you to recruit Furious Amphiptherians."
 				}
 			}

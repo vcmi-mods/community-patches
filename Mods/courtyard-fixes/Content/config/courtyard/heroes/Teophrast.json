@@ -1,17 +1,17 @@
 {
-	"courtyard:07teophrast": {
-		"specialty": {
-			"bonuses": {
-				"wood": {
-					"updater#override": {
-						"type": "TIMES_HERO_LEVEL",
-						"stepSize": 7
+	"courtyard:07teophrast" : {
+		"specialty" : {
+			"bonuses" : {
+				"wood" : {
+					"updater#override" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 7
 					}
 				},
-				"ore": {
-					"updater#override": {
-						"type": "TIMES_HERO_LEVEL",
-						"stepSize": 7
+				"ore" : {
+					"updater#override" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 7
 					}
 				}
 			}

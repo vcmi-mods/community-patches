@@ -1,11 +1,11 @@
 {
-	"courtyard:08audred": {
-		"specialty": {
-			"stepSize": 20
+	"courtyard:08audred" : {
+		"specialty" : {
+			"stepSize" : 20
 		},
-		"texts": {
-			"specialty": {
-				"description": "Increases the speed of Homunculi and Gilded Homunculi by 1 and their base Attack and Defense by 20% for every 2 full hero levels."
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the speed of Homunculi and Gilded Homunculi by 1 and their base Attack and Defense by 20% for every 2 full hero levels."
 			}
 		}
 	}

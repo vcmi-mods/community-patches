@@ -1,38 +1,38 @@
 {
-	"name": "HotA Game Balance – Heroes",
-	"description": "Applies HotA creature specialty scaling to Courtyard heroes while retaining their unique abilities.",
-	"modType": "Compatibility",
-	"version": "1.0.1",
-	"keepDisabled": true,
-	"depends": [
+	"name" : "HotA Game Balance – Heroes",
+	"description" : "Applies HotA creature specialty scaling to Courtyard heroes while retaining their unique abilities.",
+	"modType" : "Compatibility",
+	"version" : "1.0.1",
+	"keepDisabled" : true,
+	"depends" : [
 		"hota.gamebalance.heroes"
 	],
-	"compatibility": {
-		"min": "1.8.0"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"heroes": [
+	"heroes" : [
 		"config/courtyard/heroes/raphus.json",
 		"config/courtyard/heroes/audred.json",
 		"config/courtyard/heroes/kanim.json"
 	],
-	"translations": [
+	"translations" : [
 		"translation/english.json"
 	],
-	"polish": {
-		"name": "HotA Game Balance – bohaterowie",
-		"description": "Dostosowuje skalowanie specjalizacji stworzeń bohaterów Dworu do HotA, zachowując ich unikalne zdolności.",
-		"translations": [
+	"polish" : {
+		"name" : "HotA Game Balance – bohaterowie",
+		"description" : "Dostosowuje skalowanie specjalizacji stworzeń bohaterów Dworu do HotA, zachowując ich unikalne zdolności.",
+		"translations" : [
 			"translation/polish.json"
 		]
 	},
-	"changelog": {
-		"1.0.0": [
+	"changelog" : {
+		"1.0.0" : [
 			"Applied HotA creature specialty growth to Raphus, Audred and Kanim; retained their existing additional bonuses.",
 			"Added English and Polish specialty descriptions."
 		],
-		"1.0.1": [
+		"1.0.1" : [
 			"Automatically enables the Courtyard hero balance patch when HotA Game Balance Heroes is active."
 		]
 	},
-	"author": "Courtyard compatibility"
+	"author" : "Courtyard compatibility"
 }

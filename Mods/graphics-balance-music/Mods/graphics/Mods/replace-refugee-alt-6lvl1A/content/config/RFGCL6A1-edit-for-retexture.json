@@ -1,28 +1,28 @@
 {
-	"refugee-town:rfgcThaumaturge": {
-		"graphics": {
-			"animationTime": {
-				"attack": 1,
-				"idle": 10,
-				"walk": 1
+	"refugee-town:rfgcThaumaturge" : {
+		"graphics" : {
+			"animationTime" : {
+				"attack" : 1,
+				"idle" : 10,
+				"walk" : 1
 			},
-			"animation": "creatures/RFGCB-L6A1R.def",
-			"map": "creatures/RFGCA-L6A1R.def",
-			"iconSmall": "creatures/icons/RFGC6A1R-PS.png",
-			"iconLarge": "creatures/icons/RFGC6A1R-PB.png",
-			"timeBetweenFidgets": 1,
-			"missile": {
-				"projectile": "creatures/projectile/PMAGEX.DEF",
-				"attackClimaxFrame": 4,
-				"offset": {
-					"lowerX": 62,
-					"lowerY": -93,
-					"middleX": 62,
-					"middleY": -93,
-					"upperX": 62,
-					"upperY": -93
+			"animation" : "creatures/RFGCB-L6A1R.def",
+			"map" : "creatures/RFGCA-L6A1R.def",
+			"iconSmall" : "creatures/icons/RFGC6A1R-PS.png",
+			"iconLarge" : "creatures/icons/RFGC6A1R-PB.png",
+			"timeBetweenFidgets" : 1,
+			"missile" : {
+				"projectile" : "creatures/projectile/PMAGEX.DEF",
+				"attackClimaxFrame" : 4,
+				"offset" : {
+					"lowerX" : 62,
+					"lowerY" : -93,
+					"middleX" : 62,
+					"middleY" : -93,
+					"upperX" : 62,
+					"upperY" : -93
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -38,13 +38,13 @@
 				]
 			}
 		},
-		"sound": {
-			"attack": "ENCHATTK.wav",
-			"defend": "ENCHDFND.wav",
-			"killed": "ENCHKILL.wav",
-			"move": "ENCHMOVE.wav",
-			"shoot": "ENCHSHOT.wav",
-			"wince": "ENCHWNCE.wav"
+		"sound" : {
+			"attack" : "ENCHATTK.wav",
+			"defend" : "ENCHDFND.wav",
+			"killed" : "ENCHKILL.wav",
+			"move" : "ENCHMOVE.wav",
+			"shoot" : "ENCHSHOT.wav",
+			"wince" : "ENCHWNCE.wav"
 		}
 	}
 }
