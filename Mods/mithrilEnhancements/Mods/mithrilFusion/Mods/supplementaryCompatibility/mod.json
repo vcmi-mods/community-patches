@@ -11,7 +11,7 @@
 	"name" : "HotA Community Expansion Compatibility",
 	"description" : "Adds the Great Woe of the Crawlers fusion recipe. Anduran is already fused and is left unchanged.",
 	"depends" : [
-		"hota.supplementary"
+		"community-patches.supplementary"
 	],
 	"artifacts" : [
 		"config/artifacts.json"

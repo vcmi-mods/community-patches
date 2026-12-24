@@ -1,5 +1,5 @@
 {
-	"wake-of-gods.mithril.mithrilenhancements.mithrilfusion:mithrilArcaneFoundry" : {
+	"community-patches.mithrilenhancements.mithrilfusion:mithrilArcaneFoundry" : {
 		"types" : {
 			"mithrilArcaneFoundry" : {
 				"rewards" : {
@@ -7,14 +7,14 @@
 						{
 							"limiter" : {
 								"artifacts" : [
-									"hota.supplementary:greatWoeOfTheCrawlers"
+									"community-patches.supplementary:greatWoeOfTheCrawlers"
 								],
 								"resources" : {
 									"mithril" : 18
 								}
 							},
 							"takenArtifacts" : [
-								"hota.supplementary:greatWoeOfTheCrawlers"
+								"community-patches.supplementary:greatWoeOfTheCrawlers"
 							],
 							"resources" : {
 								"mithril" : -18
